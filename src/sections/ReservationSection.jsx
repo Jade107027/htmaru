@@ -11,7 +11,6 @@ import CheckCircleIcon from "@mui/icons-material/CheckCircle";
 
 const reservationInfo = [
   "예약은 네이버로만 가능합니다.\n(3주 전부터 예약 가능)",
-  "10인 이상 단체 예약은 전화문의 부탁 드립니다.",
   "예약 확정 후 변경 및 취소는 예약일 하루 전까지 네이버로 가능합니다.",
   "주말 및 공휴일 예약은 조기 마감될 수 있으니 참고 부탁 드립니다.",
 ];
